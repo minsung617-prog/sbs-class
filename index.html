@@ -845,8 +845,8 @@
     <div class="tab-pills" id="sch-type-pills">
       <button class="tab-pill active" onclick="setTab('sch','mt',this)" data-key="mt">월·목</button>
       <button class="tab-pill" onclick="setTab('sch','day9',this)" data-key="day9">9일제 격일</button>
-      <button class="tab-pill" onclick="setTab('sch','ai1',this)" data-key="ai1">AI에이전트</button>
-      <button class="tab-pill" onclick="setTab('sch','ai2',this)" data-key="ai2">AI프롬프트</button>
+      <button class="tab-pill" onclick="setTab('sch','ai2',this)" data-key="ai2">AI에이전트 오전반 (월수금)</button>
+      <button class="tab-pill" onclick="setTab('sch','ai1',this)" data-key="ai1">AI에이전트 저녁반 (화목)</button>
     </div>
 
     <!-- 월목 시간표 -->
@@ -1514,10 +1514,7 @@
         <div class="cal-date">11</div>
         <div class="cal-block mwf">월·수·금</div>
       </div>
-      <div class="cal-cell">
-        <div class="cal-date">12</div>
-        <div class="cal-block mwf">월·수·금</div>
-      </div>
+      <div class="cal-cell empty"><div class="cal-date">12</div></div>
       <div class="cal-cell">
         <div class="cal-date">13</div>
         <div class="cal-block mwf">월·수·금</div>
@@ -2429,7 +2426,7 @@ function showSch() {
   const el = document.getElementById(id(schKey));
   if (el) el.style.display = '';
   document.querySelectorAll('#sch-period-pills .tab-pill').forEach(b => b.classList.toggle('active', b.dataset.period === schPeriod));
-  // 12월에 없는 유형(AI에이전트)은 버튼 숨김
+  // 해당 기간 시간표가 없는 유형은 버튼 숨김
   document.querySelectorAll('#sch-type-pills .tab-pill').forEach(b => {
     const has = !!document.getElementById(schPeriod === 'dec' ? 'sch-' + b.dataset.key + '-dec' : 'sch-' + b.dataset.key);
     b.style.display = has ? '' : 'none';
