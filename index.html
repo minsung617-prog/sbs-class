@@ -840,6 +840,7 @@
 
     <div class="tab-pills" id="sch-period-pills">
       <button class="tab-pill" data-period="dec" onclick="setSchPeriod('dec')">12월 개강반 (12/15~)</button>
+      <button class="tab-pill" data-period="jan" onclick="setSchPeriod('jan')">1월 개강반 (1/14~)</button>
     </div>
     <div class="tab-pills" id="sch-type-pills">
       <button class="tab-pill active" onclick="setTab('sch','mt',this)" data-key="mt">월-목</button>
@@ -848,8 +849,222 @@
       <button class="tab-pill" onclick="setTab('sch','ai1',this)" data-key="ai1">화목</button>
     </div>
 
+<!-- ── 1월 개강 시간표 ── -->
+<div id="sch-mt-jan" style="display:none">
+  <div class="cal-wrap">
+    <div class="cal-header">2027년 1월 14일 ~ 2월 12일</div>
+
+    <div class="cal-grid">
+      <div class="cal-dow">월</div>
+      <div class="cal-dow">화</div>
+      <div class="cal-dow">수</div>
+      <div class="cal-dow">목</div>
+      <div class="cal-dow">금</div>
+
+      <!-- 1월 11일 주 -->
+      <div class="cal-cell empty"></div>
+      <div class="cal-cell empty"></div>
+      <div class="cal-cell empty"></div>
+      <div class="cal-cell">
+        <div class="cal-date">14</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell empty"><div class="cal-date">15</div></div>
+
+      <!-- 1월 18일 주 -->
+      <div class="cal-cell">
+        <div class="cal-date">18</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">19</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">20</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">21</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell empty"><div class="cal-date">22</div></div>
+
+      <!-- 1월 25일 주 -->
+      <div class="cal-cell">
+        <div class="cal-date">25</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">26</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">27</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">28</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell empty"><div class="cal-date">29</div></div>
+
+      <!-- 2월 1일 주 -->
+      <div class="cal-cell">
+        <div class="cal-date">1</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">2</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">3</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">4</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell empty"><div class="cal-date">5</div></div>
+
+      <!-- 2월 8일 주 -->
+      <div class="cal-cell"><div class="cal-date">8</div><div class="cal-block holiday-note">설날</div></div>
+      <div class="cal-cell"><div class="cal-date">9</div><div class="cal-block holiday-note">설날</div></div>
+      <div class="cal-cell">
+        <div class="cal-date">10</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">11</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">12</div>
+        <div class="cal-block mt">월 ~ 목</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cal-legend">
+    <div class="legend-item">
+      <div class="legend-dot mt"></div>월·화·수·목 수업일
+    </div>
+  </div>
+</div>
+<div id="sch-day9-jan" style="display:none">
+  <div class="cal-wrap">
+    <div class="cal-header">2027년 1월 14일 ~ 2월 12일</div>
+
+    <div class="cal-grid">
+      <div class="cal-dow">월</div>
+      <div class="cal-dow">화</div>
+      <div class="cal-dow">수</div>
+      <div class="cal-dow">목</div>
+      <div class="cal-dow">금</div>
+
+      <!-- 1월 11일 주 -->
+      <div class="cal-cell empty"></div>
+      <div class="cal-cell empty"></div>
+      <div class="cal-cell empty"></div>
+      <div class="cal-cell">
+        <div class="cal-date">14</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">15</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+
+      <!-- 1월 18일 주 -->
+      <div class="cal-cell">
+        <div class="cal-date">18</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">19</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">20</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">21</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">22</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+
+      <!-- 1월 25일 주 -->
+      <div class="cal-cell">
+        <div class="cal-date">25</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">26</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">27</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">28</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">29</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+
+      <!-- 2월 1일 주 -->
+      <div class="cal-cell">
+        <div class="cal-date">1</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">2</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">3</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">4</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+      <div class="cal-cell">
+        <div class="cal-date">5</div>
+        <div class="cal-block twf">화목금</div>
+      </div>
+
+      <!-- 2월 8일 주 -->
+      <div class="cal-cell"><div class="cal-date">8</div><div class="cal-block holiday-note">설날</div></div>
+      <div class="cal-cell"><div class="cal-date">9</div><div class="cal-block holiday-note">설날</div></div>
+      <div class="cal-cell">
+        <div class="cal-date">10</div>
+        <div class="cal-block mwf">월수금</div>
+      </div>
+      <div class="cal-cell empty"><div class="cal-date">11</div></div>
+      <div class="cal-cell empty"><div class="cal-date">12</div></div>
+    </div>
+  </div>
+
+  <div class="cal-legend">
+    <div class="legend-item">
+      <div class="legend-dot mwf"></div>월·수·금 수업일
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot twf"></div>화·목·금 수업일
+    </div>
+  </div>
+</div>
 <!-- ── 12월 개강 시간표 ── -->
-<div id="sch-mt-dec">
+<div id="sch-mt-dec" style="display:none">
   <div class="cal-wrap">
     <div class="cal-header">2026년 12월 15일 ~ 2027년 1월 11일</div>
 
@@ -2037,27 +2252,26 @@ function showPage(id) {
 }
 
 /* ── TAB LOGIC ── */
-// 격일 시간표: 11월 개강반 / 12월 개강반 (12/15부터 자동으로 12월이 기본)
+// 격일 시간표: 개강반별 기간(dec, jan ...). 1/14부터는 1월 개강반이 기본
 let schKey = 'mt';
-let schPeriod = 'dec';
+let schPeriod = (new Date() >= new Date(2027, 0, 14)) ? 'jan' : 'dec';
+const SCH_PERIODS = ['dec', 'jan'];
+const schId = (k, p) => 'sch-' + k + '-' + p;
 function showSch() {
-  const id = k => 'sch-' + k + (schPeriod === 'dec' ? '-dec' : '');
-  ['mt','day9','ai1','ai2'].forEach(k => {
-    ['sch-' + k, 'sch-' + k + '-dec'].forEach(x => { const el = document.getElementById(x); if (el) el.style.display = 'none'; });
-  });
-  const el = document.getElementById(id(schKey));
+  ['mt','day9','ai1','ai2'].forEach(k => SCH_PERIODS.forEach(p => { const el = document.getElementById(schId(k, p)); if (el) el.style.display = 'none'; }));
+  const el = document.getElementById(schId(schKey, schPeriod));
   if (el) el.style.display = '';
   document.querySelectorAll('#sch-period-pills .tab-pill').forEach(b => b.classList.toggle('active', b.dataset.period === schPeriod));
   // 해당 기간 시간표가 없는 유형은 버튼 숨김
   document.querySelectorAll('#sch-type-pills .tab-pill').forEach(b => {
-    const has = !!document.getElementById(schPeriod === 'dec' ? 'sch-' + b.dataset.key + '-dec' : 'sch-' + b.dataset.key);
+    const has = !!document.getElementById(schId(b.dataset.key, schPeriod));
     b.style.display = has ? '' : 'none';
     b.classList.toggle('active', b.dataset.key === schKey);
   });
 }
 function setSchPeriod(p) {
   schPeriod = p;
-  if (!document.getElementById(p === 'dec' ? 'sch-' + schKey + '-dec' : 'sch-' + schKey)) schKey = 'mt';
+  if (!document.getElementById(schId(schKey, p))) schKey = 'mt';
   showSch();
 }
 document.addEventListener('DOMContentLoaded', showSch);
